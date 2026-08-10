@@ -1,4 +1,4 @@
-# Search Nearby Feature of Google Maps (COL106 Assignment 3)
+# Search Nearby Feature of Google Maps
 
 ## Overview
 This project implements an efficient data structure to support the **"search nearby"** functionality similar to Google Maps. Instead of scanning all locations linearly (O(n)), the solution preprocesses the dataset into a structured representation that enables **fast spatial queries**.
